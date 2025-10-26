@@ -30,7 +30,6 @@ export default function Notifications() {
           <p className="text-center py-8 text-gray-500">No notifications yet</p>
         ) : (
           newNotification
-            // .filter()
             .map((notif) => (
               <NotificationList
                 notif={notif}

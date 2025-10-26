@@ -2,13 +2,11 @@ import { Bell } from "lucide-react";
 
 export default function Header() {
   const requestNotificationPermission = async () => {
-    // Check if the browser supports notifications
     if (!("Notification" in window)) {
       console.log("This browser does not support notifications.");
       return;
     }
 
-    // Check current permission state
     console.log("Current permission:", Notification.permission);
 
     if (Notification.permission === "granted") {
@@ -21,12 +19,10 @@ export default function Header() {
       return;
     }
 
-    // Ask for permission
     const permission = await Notification.requestPermission();
     console.log("User selected:", permission);
 
     if (permission === "granted") {
-      // Send a test notification
       new Notification("Notifications enabled!", {
         body: "You’ll now receive updates.",
       });

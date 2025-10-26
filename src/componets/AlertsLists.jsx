@@ -1,5 +1,4 @@
 import { Trash2 } from "lucide-react";
-// import { useGlobal } from "../lib/ContextAPI";
 export default function AlertsLists({ col, deleteCollection }) {
   return (
     <div className="p-4 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
