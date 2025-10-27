@@ -47,7 +47,7 @@ export default function ActiveAlerts() {
       </div>
 
       {showAddForm && (
-        <div className="mb-4 p-4 bg-orange-50 rounded-xl border-2 text-gray-600 border-orange-200">
+        <div className="mb-4 p-4 bg-orange-50 rounded-xl w-fit md:w-full mx-auto border-2  text-gray-600 border-orange-200">
           <div className="space-y-3">
             {lastAddedItem === null ? (
               <h1 className="text-red-400 text-sm">
@@ -58,7 +58,7 @@ export default function ActiveAlerts() {
               <h1>{lastAddedItem.name}</h1>
             )}
 
-            <div className="flex gap-2">
+            <div className="flex gap-2 justify-between">
               <input
                 type="number"
                 step="0.001"
@@ -73,7 +73,7 @@ export default function ActiveAlerts() {
                     return updated;
                   })
                 }
-                className="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent"
+                className=" px-4 py-2 border w-[50%] md:w-full border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent"
               />
               <button
                 disabled={lastAddedItem === null}
